@@ -7,9 +7,18 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "hw-lesson-11-es": "node ./hw-lesson-11/hw-1.js",
+  "hw-lesson-11-pr": "node ./hw-lesson-11/hw-1.js"
+},
   "dependencies": {
-    "chalk": "^5.6.2"
+    "chalk": "^5.6.2",
+    "jest": "^30.4.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.6.0",
+    "globals": "^17.7.0",
+    "husky": "^9.1.7",
+    "prettier": "^3.9.0"
   }
 }
